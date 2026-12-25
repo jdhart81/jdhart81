@@ -8,7 +8,12 @@ I build open tools for conservation, soil science, understanding mathematical st
 
 **Conservation and the tools needed to practice it are central to our open-source mission.** We are building tools that communities can inspect, adapt and improve: organizing shared stewardship, comparing forest-management options, contributing soil observations, and making the supporting methods and evidence easier to understand.
 
-**Start with [ProofLens](https://jdhart81.github.io/prooflens/): explore a mathematical statement, change an input, and see how its assumptions shape the result.**
+**Pick the door that fits you:**
+
+- **You care for land:** [start or join a co-op on VergeCommon](https://vergecommon.com/network/).
+- **You plan forests:** [check a harvest plan with Dendritic Forest Management](https://github.com/jdhart81/hdfm-framework#start-with-the-working-application).
+- **You farm or design farms:** [see finished field designs from Contour Alley Designer](https://github.com/viridisconservation/contour-alley-designer/tree/main/examples/landscapes).
+- **You work in Lean or AI for math:** [import EcoLib](https://github.com/jdhart81/ecolib#use-it) or [test a prover on Eco-Lean Bench](https://huggingface.co/datasets/viridis-research/eco-lean-bench).
 
 ## Projects to explore
 
@@ -16,6 +21,8 @@ I build open tools for conservation, soil science, understanding mathematical st
 | --- | --- | --- |
 | [VergeCommon](https://github.com/jdhart81/verge-common) | Organize community conservation projects, document field evidence, and make group decisions with consent and access controls. | [Find a first contribution](https://github.com/jdhart81/verge-common#find-your-first-contribution). |
 | [Dendritic Forest Management (DFM)](https://github.com/jdhart81/hdfm-framework) | Compare forest-retention options around roads and waterways with traceable inputs, maps, and portable reports. | [Run the working application with a fictional watershed](https://github.com/jdhart81/hdfm-framework#start-with-the-working-application). |
+| [Contour Alley Designer](https://github.com/viridisconservation/contour-alley-designer) | Design tree rows for a field and see modeled water, carbon and cost results with their uncertainty. | [Open a finished design](https://github.com/viridisconservation/contour-alley-designer/tree/main/examples/landscapes). |
+| [EcoLib](https://github.com/jdhart81/ecolib) | Use a Lean 4 library of machine-checked results in ecology and conservation decisions. | [Import it](https://github.com/jdhart81/ecolib#use-it). |
 | [Global Soil Intelligence Project (GSIP)](https://github.com/global-soil-intelligence/gsip) | Contribute privacy-conscious soil observations and explore open soil-mapping tools with explicit uncertainty. | [Explore the project and contributor guide](https://github.com/global-soil-intelligence/gsip). |
 | [ProofLens](https://github.com/jdhart81/prooflens) | Turn supported Lean statements into visual explanations with explicit proof status and provenance. | [Try the two-minute browser walkthrough](https://github.com/jdhart81/prooflens/blob/main/docs/two-minute-demo.md). |
 | [Viridis Canon](https://github.com/jdhart81/viridis-canon) | Inspect public research sources, exact claim scopes, build records, and certification boundaries. | [Read the current scope and reproduction guide](https://github.com/jdhart81/viridis-canon#start-here). |
@@ -54,7 +61,7 @@ Our [AI Scientist fork](https://github.com/jdhart81/AI-Scientist-fork), [TOFMapp
 
 [Bring your own statement and save a reusable ProofLens explanation](https://jdhart81.github.io/jdhart81/prooflens-builder-use/) — a browser trial and a manual companion-page recipe for theorem documentation.
 
-ProofLens is the easiest place to begin. Load a built-in example, change one parameter, and describe what changed and why. Then try a supported statement you want to understand.
+To try a mathematical statement, open ProofLens. Load a built-in example, change one parameter, and describe what changed and why. Then try a supported statement you want to understand.
 
 If it helps you answer a real question, or you get stuck, [share a short first-use report](https://github.com/jdhart81/prooflens/issues/new?template=builder_trial.yml). A successful example or a precise failure gives us something concrete to improve.
 
